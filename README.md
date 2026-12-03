@@ -1,16 +1,22 @@
 ## Hi there 👋
 
-<!--
-**ziyouzcl/ziyouzcl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Changle Zhang
 
-Here are some ideas to get you started:
+**College of Bioinformatics Science and Technology**  
+**Harbin Medical University**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📧 Email: [zhangchangle@hrbmu.edu.cn](mailto:zhangchangle@hrbmu.edu.cn)
+
+## Research Interests
+
+- Survival Analysis
+- Machine Learning
+- Representation Learning
+- Biomedical Data Analysis
+
+## Research Focus
+
+My research interests focus on machine learning methods for biomedical data analysis, with particular emphasis on survival analysis and representation learning.
+
+
+
